@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Project</title>
+<style>
+body {
+	text-align: center;
+	background-image: url('https://codetheweb.blog/assets/img/posts/css-advanced-background-images/mountains.jpg');
+	background-size: 2000px;
+	background-attachment: fixed;
+	color: navy;
+}
+h1 {
+	font-size: 55px;
+	text-shadow: 5px 5px 6px black;
+}
+h2{
+	text-shadow: 5px 5px 6px black;
+}
+p {
+	font-size: 20px;
+}
+Button:hover{
+	color: white;
+	background-color: black;
+}
+</style>
+<script>
+	var c;
+function binary(){
+binary1()
+binary2()
+binary3()
+}
+function binary1(){
+  var myNumber = document.getElementById("decNum").value;
+  var a = Number(myNumber);
+
+  if (a < 0 || a > 255) alert("Invalid number!");
+    else {
+    var a1 = a.toString(2);
+    while(a1.length < 8) {
+      a1 = "0"+a1;
+    }
+
+
+    var fullAnswer = a1.substring(0,4) + "" + a1.substring(4);
+    document.getElementById("unBinary").innerHTML = "Unsigned Binary "+fullAnswer;
+
+
+  }
+
+}
+
+function binary2(){
+  var myNumber = document.getElementById("decNum").value;
+  var b = Number(myNumber);
+
+  if (b < 0 || b > 255);
+    else {
+    var b1 = b.toString(2);
+    var array = b1.split("");
+    var count = b1.length;
+    while(count > 0) {
+if (array[count - 1] === "0") array[count - 1] = "1";
+else {
+if (array[count - 1] === "1") array[count -1] = "0";
+
+}
+count = count - 1;
+    }
+    var b2 = array.join("")
+    while(b2.length < 8) {
+      b2 = "1"+b2;
+    }
+
+    c = b2;
+    var fullAnswer2 = b2.substring(0,4) + "" + b2.substring(4);
+    document.getElementById("oneCom").innerHTML = "One's Complement "+fullAnswer2;
+    }
+}
+
+function binary3(){
+
+    var arrayC = c.split("");
+    var countC = 8;
+    while(countC > 0) {
+if (arrayC[countC - 1] === "0") {
+  arrayC[countC - 1] = "1";
+countC = 0;} else {
+arrayC[countC -1] = "0";
+countC = countC - 1;
+}
+    }
+    var c2 = arrayC.join("");
+
+
+
+    var fullAnswer3 = c2.substring(0,4) + "" + c2.substring(4);
+    document.getElementById("twosCom").innerHTML = "Two's Complement "+fullAnswer3;
+
+}
+</script>
+</head>
+<body>
+
+<h1>Group Project</h1>
+<h2>&darr;Enter an integer between 0 to 255&darr;<h2>
+<input type="text" id="decNum">
+<button onclick="binary()">Convert</button>
+<p> <span id="unBinary"></span></p>
+<p><span id="oneCom"></span></p>
+<p><span id="twosCom"></span></p>
+<p><span id="noRealValue"></span></p>
+</body>
+</html>

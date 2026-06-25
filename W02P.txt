@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title></title>
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */
+header {
+    background-color: #666;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+    float: left;
+    width: 30%;
+    height: 300px; /* only for demonstration, should be removed */
+    background: #ccc;
+    padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+article {
+    float: right;
+    padding: 20px;
+    width: 70%;
+  
+table {
+    border: 1px solid black;
+    table tr{ border:1px solid #F00 ;  }
+table td{ padding:20px; }
+}
+}
+
+section:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+footer {
+    background-color: #777;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1> Go Wolverines</h1>
+<img style="-webkit-user-select: none;cursor: zoom-in;" src="http://printingservices.sbccd.org/~/media/Images/SBCCD/PrintingServices/Logos/SBVC%20Logo%202-08-color.jpg" width="390" height="118">
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><a href="https://www.valleycollege.edu/">SBVC Homepage</a></li>
+      <li><a href="https://www.google.com">Google</a></li>
+      <li><a href="https://www.youtube.com">Youtube</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <table style="width:100%">
+  <tr>
+    <th>Course Name</th>
+    <th>Instructor Name
+</th> 
+    <th>Number of Units</th>
+  </tr>
+  <tr>
+    <td>MATH-108-74
+Introduction to Probability and Statistics</td>
+    <td>Vicente,Alvarez</td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>CS-110-71
+Fundamentals of Computer Science</td>
+    <td>Roger,Powell</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>COMMST-100-02
+Elements of Public Speaking</td>
+    <td>Diana L. Alblinger
+</td>
+    <td>3</td>
+  </tr>
+  <tr>
+  <td>ENGL-102-05
+Intermediate Composition and Critical Thinking</td>
+  <td>Mark R. Henry</td>
+  <td>4</td>
+ 
+</table>
+  </article>
+</section>
+
+<footer><p>&copy;2018, Kevin Sheaffer
+</footer>
+
+</body>
+</html>

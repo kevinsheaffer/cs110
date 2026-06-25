@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html> 
+<head>/* Kevin Sheaffer */
+<style>
+body {
+    background-color: AntiqueWhite;
+    color: Gray;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+p {
+	color: DarkBlue;
+    font-family: verdana;
+    font-size: 20px;
+}
+
+#bold { 
+	font-weight: bold;
+}
+
+ol.Roman { 
+	list-style-type:Roman;
+}
+
+a:hover {
+	font-weight: bold;
+}
+
+th{
+	background-color:DarkGreen;
+    color:CornSilk
+}
+
+tr{
+	background-color:SaddleBrown;
+    color:Gold
+}
+
+</style>
+</head>
+<body>
+
+</body>
+</html>
